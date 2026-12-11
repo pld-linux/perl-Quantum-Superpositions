@@ -7,13 +7,13 @@
 Summary:	Quantum::Superpositions - QM-like superpositions in Perl
 Summary(pl.UTF-8):	Quantum::Superpositions - superpozycje z mechaniki kwantowej w Perlu
 Name:		perl-Quantum-Superpositions
-Version:	2.02
-Release:	3
+Version:	2.03
+Release:	1
 # same as perl (5.6.1 or later)
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/%{pdir}/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	40a3a398ca24be6de510667d92c02f5e
+# Source0-md5:	4d81992edab6434fbaff786b1d5eaeda
 URL:		http://search.cpan.org/dist/Quantum-Superpositions/
 BuildRequires:	perl-devel >= 1:5.8.0
 BuildRequires:	rpm-perlprov >= 4.1-13
